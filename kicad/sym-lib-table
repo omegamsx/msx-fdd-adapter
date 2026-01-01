@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name MSX-FDD-Adapter-rescue)(type Legacy)(uri ${KIPRJMOD}/MSX-FDD-Adapter-rescue.lib)(options "")(descr ""))
+)
